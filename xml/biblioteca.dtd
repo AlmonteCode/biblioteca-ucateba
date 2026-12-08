@@ -6,5 +6,5 @@
 <!ELEMENT titulo (#PCDATA)>
 <!ELEMENT autor (#PCDATA)>
 <!ELEMENT categoria (#PCDATA)>
-<!ELEMENT año (#PCDATA)>
+<!ELEMENT anio (#PCDATA)>
 <!ELEMENT descripcion (#PCDATA)>
