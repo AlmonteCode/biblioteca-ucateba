@@ -195,3 +195,46 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* Formulario de contacto */
+
+#formulario-contacto {
+    max-width: 650px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    outline: 2px solid var(--color-principal);
+    border-color: var(--color-principal);
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+#respuesta-formulario {
+    margin-top: 15px;
+    font-weight: bold;
+}
