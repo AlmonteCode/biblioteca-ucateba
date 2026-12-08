@@ -238,3 +238,84 @@ footer {
     margin-top: 15px;
     font-weight: bold;
 }
+
+
+/* Tabla de horarios */
+
+.tabla-horarios {
+    width: 100%;
+    max-width: 750px;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabla-horarios caption {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.tabla-horarios th,
+.tabla-horarios td {
+    padding: 13px;
+    text-align: left;
+    border: 1px solid #dddddd;
+}
+
+.tabla-horarios thead {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+.tabla-horarios tbody tr:nth-child(even) {
+    background-color: var(--color-secundario);
+}
+
+/* Pantallas grandes */
+
+@media (min-width: 1200px) {
+
+    .contenedor {
+        max-width: 1150px;
+    }
+
+    .hero {
+        padding: 100px 0;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .seccion {
+        padding: 75px 0;
+    }
+
+}
+
+/* Ajustes para pantallas pequeñas */
+
+@media (max-width: 400px) {
+
+    .logo {
+        font-size: 19px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .campo input,
+    .campo textarea {
+        font-size: 14px;
+    }
+
+}
