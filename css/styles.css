@@ -1,0 +1,197 @@
+
+/* Estilos generales de Biblioteca Lectura Viva */
+
+:root {
+    --color-principal: #244c66;
+    --color-secundario: #e9f0f4;
+    --color-texto: #333333;
+    --color-blanco: #ffffff;
+    --color-acento: #d9a441;
+    --ancho-contenido: 1100px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-texto);
+    background-color: var(--color-blanco);
+    line-height: 1.6;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: var(--ancho-contenido);
+    margin: auto;
+}
+
+/* Encabezado */
+
+header {
+    background-color: var(--color-blanco);
+    border-bottom: 1px solid #eeeeee;
+}
+
+.encabezado {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--color-principal);
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--color-acento);
+}
+
+/* Presentación principal */
+
+.hero {
+    background-color: var(--color-secundario);
+    padding: 85px 0;
+}
+
+.hero-contenido {
+    max-width: 650px;
+}
+
+.hero h1 {
+    color: var(--color-principal);
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #18384d;
+}
+
+/* Secciones */
+
+.seccion {
+    padding: 60px 0;
+}
+
+.seccion h2 {
+    color: var(--color-principal);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.introduccion {
+    max-width: 700px;
+    margin-bottom: 30px;
+}
+
+/* Libros destacados */
+
+.libros {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.libro {
+    padding: 25px;
+    background-color: #f7f9fa;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.libro:hover {
+    transform: translateY(-5px);
+}
+
+.libro h3 {
+    color: var(--color-principal);
+    margin-bottom: 10px;
+}
+
+/* Pie de página */
+
+footer {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 30px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .libros {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+
+/* Móvil */
+
+@media (max-width: 600px) {
+    .encabezado {
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .libros {
+        grid-template-columns: 1fr;
+    }
+}
