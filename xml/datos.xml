@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE biblioteca SYSTEM "biblioteca.dtd">
+<biblioteca>
+
+    <libro>
+        <titulo>El Principito</titulo>
+        <autor>Antoine de Saint-Exupéry</autor>
+        <categoria>Literatura</categoria>
+        <año>1943</año>
+        <descripcion>Una historia sobre la amistad, el amor y la importancia de ver más allá de las apariencias.</descripcion>
+    </libro>
+
+    <libro>
+        <titulo>Don Quijote de la Mancha</titulo>
+        <autor>Miguel de Cervantes</autor>
+        <categoria>Novela</categoria>
+        <año>1605</año>
+        <descripcion>Las aventuras de un hombre que decide convertirse en caballero andante.</descripcion>
+    </libro>
+
+    <libro>
+        <titulo>Cien años de soledad</titulo>
+        <autor>Gabriel García Márquez</autor>
+        <categoria>Realismo mágico</categoria>
+        <año>1967</año>
+        <descripcion>La historia de la familia Buendía a través de varias generaciones.</descripcion>
+    </libro>
+
+    <libro>
+        <titulo>La Odisea</titulo>
+        <autor>Homero</autor>
+        <categoria>Literatura clásica</categoria>
+        <año>-700</año>
+        <descripcion>El viaje de regreso de Ulises después de la guerra de Troya.</descripcion>
+    </libro>
+
+    <libro>
+        <titulo>El principito y sus amigos</titulo>
+        <autor>Antoine de Saint-Exupéry</autor>
+        <categoria>Lectura juvenil</categoria>
+        <año>1943</año>
+        <descripcion>Una lectura para reflexionar sobre los valores y las relaciones humanas.</descripcion>
+    </libro>
+
+    <libro>
+        <titulo>Platero y yo</titulo>
+        <autor>Juan Ramón Jiménez</autor>
+        <categoria>Poesía</categoria>
+        <año>1914</año>
+        <descripcion>Una obra que relata las experiencias de un poeta junto a su burro Platero.</descripcion>
+    </libro>
+
+</biblioteca>

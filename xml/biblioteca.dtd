@@ -1,0 +1,10 @@
+
+<!ELEMENT biblioteca (libro+)>
+
+<!ELEMENT libro (titulo, autor, categoria, anio, descripcion)>
+
+<!ELEMENT titulo (#PCDATA)>
+<!ELEMENT autor (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT año (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
